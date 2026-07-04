@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktail Group Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell app-container">
+    <header class="app-header">
+      <div class="header-left">
+        <div class="brand-header">
+        <div class="brand-logo" aria-label="Cocktail Group logo">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M18 10h28l-5.5 22A14.5 14.5 0 0 1 25 46a14.5 14.5 0 0 1-15.5-14.5L18 10Z" fill="currentColor"/>
+            <path d="M22 56h20v4H22Z" fill="currentColor"/>
+            <circle cx="34" cy="28" r="5" fill="#fff"/>
+          </svg>
+        </div>
+      </div>
+      </div>
+      <div class="header-right">
+        <form id="search-form" class="search-form">
+          <input id="search-input" type="text" class="search-input" placeholder="Search a drink..." aria-label="Search drinks" />
+          <button type="submit" class="search-button">Search</button>
+        </form>
+      </div>
+    </header>
+
+    <main class="layout-grid">
+      <section class="main-column">
+        <div class="section-title">
+          <h2>Drinks</h2>
+          <span id="search-status" class="status-text"></span>
+        </div>
+        <div id="drinks-container" class="cards-grid"></div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="section-title">
+          <h2>Group</h2>
+          <span id="group-count">0 / 7</span>
+        </div>
+        <div id="group-container" class="group-list">
+          <p class="empty-state">No drinks added yet.</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="details-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" aria-label="Close details">×</button>
+      <h3 id="modal-title">Drink Details</h3>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
